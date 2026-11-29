@@ -3,8 +3,8 @@
 **RISA Labs Growth APM Assignment — Challenge A: Attendee Growth (Bengaluru)**  
 **Author:** Eshan Sugeesh | [GitHub](https://github.com/EshanSugeesh) • [LinkedIn](https://www.linkedin.com/in/eshan-sugeesh/)
 
-* **Live Working Product:** [Launch CampusFest Growth Command Center]([YOUR_STREAMLIT_APP_URL])
-* **Strategy Deck:** 3-Slide PDF submitted alongside this repository (`Eshan_Sugeesh_RISA_Growth_APM_Strategy.pdf`)
+* **Live Working Product:** [Launch CampusFest Growth Command Center]([[YOUR_STREAMLIT_APP_URL](https://campusfest-growth-trackcenter.streamlit.app/)])
+
 
 ---
 
